@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor Real - Cardápio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sabor Real</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cardapio.html">Cardápio</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Seção Lanches -->
+    <section class="categoria">
+      <h2>Lanches</h2>
+      <div class="produtos">
+        <div class="card">
+          <img src="imagens/hamburguer.png" alt="Hambúrguer">
+          <h3>Hambúrguer</h3>
+          <p>R$ 15,00</p>
+        </div>
+        <div class="card">
+          <img src="imagens/xsalada.png" alt="X-Salada">
+          <h3>X-Salada</h3>
+          <p>R$ 18,00</p>
+        </div>
+        <div class="card">
+          <img src="imagens/cachorro_quente.png" alt="Cachorro-Quente">
+          <h3>Cachorro-Quente</h3>
+          <p>R$ 12,00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Bebidas -->
+    <section class="categoria">
+      <h2>Bebidas</h2>
+      <div class="produtos">
+        <div class="card">
+          <img src="imagens/refrigerante.png" alt="Refrigerante">
+          <h3>Refrigerante</h3>
+          <p>R$ 6,00</p>
+        </div>
+        <div class="card">
+          <img src="imagens/suco.png" alt="Suco Natural">
+          <h3>Suco Natural</h3>
+          <p>R$ 8,00</p>
+        </div>
+        <div class="card">
+          <img src="imagens/agua.png" alt="Água">
+          <h3>Água</h3>
+          <p>R$ 3,00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Sobremesas -->
+    <section class="categoria">
+      <h2>Sobremesas</h2>
+      <div class="produtos">
+        <div class="card">
+          <img src="imagens/pudim.png" alt="Pudim">
+          <h3>Pudim</h3>
+          <p>R$ 7,00</p>
+        </div>
+        <div class="card">
+          <img src="imagens/sorvete.png" alt="Sorvete">
+          <h3>Sorvete</h3>
+          <p>R$ 10,00</p>
+        </div>
+        <div class="card">
+          <img src="imagens/bolo.png" alt="Bolo">
+          <h3>Bolo</h3>
+          <p>R$ 9,00</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabela de Combos -->
+    <section class="combos">
+      <h2>Combos Especiais</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Combo</th>
+            <th>Itens</th>
+            <th>Preço</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Combo 1</td>
+            <td>Hambúrguer + Refrigerante</td>
+            <td>R$ 20,00</td>
+          </tr>
+          <tr>
+            <td>Combo 2</td>
+            <td>X-Salada + Suco</td>
+            <td>R$ 25,00</td>
+          </tr>
+          <tr>
+            <td>Combo 3</td>
+            <td>Cachorro-Quente + Água + Pudim</td>
+            <td>R$ 22,00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Formulário de Pedido -->
+    <section class="pedido">
+      <h2>Faça seu Pedido</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="pedido">Pedido:</label>
+        <textarea id="pedido" name="pedido" rows="4" required></textarea>
+
+        <label for="contato">Contato (WhatsApp/Telefone):</label>
+        <input type="text" id="contato" name="contato" required>
+
+        <button type="submit">Enviar Pedido</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sabor Real. Todos os direitos reservados.</p>
+    <p>Redes sociais: 
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">WhatsApp</a>
+    </p>
+  </footer>
+</body>
+</html>
